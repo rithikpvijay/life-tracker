@@ -1,8 +1,11 @@
+import WelcomeCard from "../../components/gym/WelcomeCard";
+import StatCard from "../../components/gym/StatCard";
+
 function Gym() {
-  const welcomeText = "Good Morning , Rithik";
   return (
     <div>
-      <h1>{welcomeText}</h1>
+      <WelcomeCard />
+      <StatCard />
     </div>
   );
 }
