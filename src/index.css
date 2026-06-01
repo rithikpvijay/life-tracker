@@ -2,11 +2,22 @@
 @import "tailwindcss";
 
 @theme {
+  /* Font */
   --font-sans: "Inter", sans-serif;
+
+  /* Text */
+  --color-text-primary: #212529;
+  --color-text-gray: #6c757d;
+  --color-text-light-gray: #ced4da;
 
   /* Layout */
   --color-layout-main: #e9ecef;
   --color-layout-side: #f8f9fa;
 
   --color-gym-primary: #9ef01a;
+}
+@layer base {
+  body {
+    color: var(--color-text-primary);
+  }
 }
