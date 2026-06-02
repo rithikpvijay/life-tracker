@@ -14,7 +14,16 @@
   --color-layout-main: #e9ecef;
   --color-layout-side: #f8f9fa;
 
+  /* Gym */
   --color-gym-primary: #9ef01a;
+  --color-blue-dark: #0077b6;
+  --color-blue-light: #ade8f4;
+  --color-yellow-dark: #ffd819;
+  --color-yellow-light: #ffee99;
+  --color-red-dark: #ff0a54;
+  --color-red-light: #ff99ac;
+  --color-orange-dark: #fdb833;
+  --color-orange-light: #ffe69e;
 }
 @layer base {
   body {
