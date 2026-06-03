@@ -1,11 +1,11 @@
 import WelcomeCard from "../../components/gym/WelcomeCard";
-import StatCard from "../../components/gym/StatCard";
+import StatCards from "../../components/gym/StatCards";
 
 function Gym() {
   return (
     <div>
       <WelcomeCard />
-      <StatCard />
+      <StatCards />
     </div>
   );
 }
