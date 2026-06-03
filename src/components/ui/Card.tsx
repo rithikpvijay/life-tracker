@@ -1,12 +1,13 @@
 interface Card {
   children: React.ReactNode;
   className?: string;
+  bgColor?: string;
 }
 
-function Card(props: Card) {
+function Card({ children, className = "", bgColor = "bg-white" }: Card) {
   return (
-    <div className={`bg-white rounded-2xl p-4 shadow-sm ${props.className}`}>
-      {props.children}
+    <div className={`${bgColor} rounded-2xl p-4 shadow-sm ${className}`}>
+      {children}
     </div>
   );
 }
